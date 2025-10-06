@@ -1,0 +1,6 @@
+Report_ID,Date,Highway,Region,Type,Description
+1,2025-09-01,NH48,Delhi,Maintenance,"Traffic congestion observed at NH48 near Delhi due to maintenance work, causing 2-hour delay."
+2,2025-09-02,NH44,TollPlaza,Accident,"Accident reported at toll plaza on NH44 causing traffic jam and minor injuries."
+3,2025-09-03,NH27,Mumbai,Infrastructure,"New expressway section inaugurated between CityA and CityB, improving travel time."
+4,2025-09-04,NH66,Mumbai,Repair,"Road repair work on NH66 near Mumbai causing lane closures and slow-moving traffic."
+5,2025-09-05,NH27,Delhi,Weather,"Heavy rainfall disrupted traffic on NH27, multiple trucks stranded, minor flooding reported."
